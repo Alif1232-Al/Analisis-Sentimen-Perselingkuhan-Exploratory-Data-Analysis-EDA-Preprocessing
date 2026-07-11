@@ -10,7 +10,39 @@ Penelitian ini melakukan analisis sentimen terhadap diskusi publik di platform m
 
 ---
 
-## Latar Belakang
+## 📊 Dashboard Analisis
+
+<div align="center">
+
+![Dashboard Analisis Sentimen Perselingkuhan](final_dashboard.png)
+
+</div>
+
+<details>
+<summary><strong>📐 Penjelasan Dashboard</strong></summary>
+
+<br>
+
+Dashboard di atas merupakan ringkasan visual dari seluruh temuan penelitian, terdiri dari 10 panel analisis:
+
+| Panel | Deskripsi |
+|-------|-----------|
+| 📊 **Distribusi Sentimen** | Mayoritas sentimen negatif (65%) terhadap topik perselingkuhan |
+| 👥 **Aktivitas per Kelompok Umur** | Usia 18-24 tahun paling aktif berdiskusi (47%) |
+| 🏠 **Dominasi Kelas Sosial** | Kelas menengah mendominasi percakapan (60%) |
+| 💔 **Tingkat Kepuasan Hubungan** | 55% responden melaporkan kepuasan rendah |
+| ⚠️ **Faktor Penyebab** | Kepuasan rendah (90%), komunikasi (85%), narcissism (85%) |
+| ⚖️ **Perbedaan Gender** | Pria: seksual (75%), Wanita: emosional (80%) |
+| 🧠 **Dampak Psikologis** | Korban (90%), pelaku (70%), hubungan (95%) |
+| 🕸️ **Multi-Faktor Penyebab** | Kombinasi individual, relasional, sosial, teknologi |
+| 📈 **Skenario Perselingkuhan** | Single vs dual vs multi-faktor kontribusi |
+| 🎯 **Rekomendasi** | 5 strategi pemulihan berbasis evidence |
+
+</details>
+
+---
+
+## 🎯 Latar Belakang
 
 Perselingkuhan merupakan fenomena sosial yang memiliki dampak signifikan terhadap kesejahteraan psikologis individu dan stabilitas hubungan interpersonal. Dengan meningkatnya diskusi publik mengenai topik ini di media sosial, terdapat peluang untuk memahami sentimen dan persepsi masyarakat secara lebih luas. Penelitian ini memanfaatkan data berbasis komunitas untuk memberikan gambaran empiris mengenai aspek-aspek psikologis dan sosial dari fenomena tersebut.
 
@@ -59,9 +91,9 @@ Perselingkuhan merupakan fenomena sosial yang memiliki dampak signifikan terhada
 
 ---
 
-## Metodologi
+## 🔬 Metodologi
 
-### 1. Pengumpulan Data
+### 1. 📥 Pengumpulan Data
 
 Data dikumpulkan menggunakan teknik *web scraping* dari Twitter/X dengan kata kunci:
 - `selingkuh`, `perselingkuhan`
@@ -69,20 +101,20 @@ Data dikumpulkan menggunakan teknik *web scraping* dari Twitter/X dengan kata ku
 - `broken home`, `cerai`
 - `cheating`, `tidak setia`
 
-### 2. Preprocessing
+### 2. 🧹 Preprocessing
 
 - *Case folding* dan penghapusan karakter khusus
 - Penghapusan URL, mention, dan hashtag
 - Tokenisasi dan normalisasi teks
 - Penghapusan *stopwords* berbahasa Indonesia
 
-### 3. Analisis Sentimen
+### 3. 🧠 Analisis Sentimen
 
 - **Baseline**: Logistic Regression dengan TF-IDF
 - **Advanced**: Ensemble methods (Voting Classifier) dengan kombinasi Logistic Regression, Random Forest, dan Gradient Boosting
 - **Feature Engineering**: TF-IDF dengan n-gram (1-gram, 2-gram, 3-gram)
 
-### 4. Evaluasi
+### 4. 📏 Evaluasi
 
 - *Stratified K-Fold Cross-Validation* (k=5)
 - Metrik: Accuracy, Precision, Recall, F1-Score
@@ -90,60 +122,60 @@ Data dikumpulkan menggunakan teknik *web scraping* dari Twitter/X dengan kata ku
 
 ---
 
-## Temuan Utama
+## 📈 Temuan Utama
 
-### Statistik Deskriptif
+### 📋 Statistik Deskriptif
 
 | Metrik | Nilai |
 |--------|-------|
-| Total data | ~1000+ tweet |
-| Sentimen negatif | 65% |
-| Kelompok umur paling aktif | 18-24 tahun (47%) |
-| Kelas sosial dominan | Menengah (60%) |
+| 📊 Total data | ~1000+ tweet |
+| 😞 Sentimen negatif | 65% |
+| 👥 Kelompok umur paling aktif | 18-24 tahun (47%) |
+| 🏠 Kelas sosial dominan | Menengah (60%) |
 
-### Faktor Penyebab (Berdasarkan Literatur)
+### ⚠️ Faktor Penyebab (Berdasarkan Literatur)
 
 | Faktor | Skor Prediktor | Sumber |
 |--------|---------------|--------|
-| Kepuasan hubungan rendah | 90% | Vowels et al. (2021) |
-| Kurang komunikasi | 85% | Niculae et al. (2015) |
-| Narcissism & Dark Triad | 85% | Buss et al. (1997) |
-| Insecure attachment | 65% | Hazan & Shaver (1987) |
+| 💔 Kepuasan hubungan rendah | 90% | Vowels et al. (2021) |
+| 🗣️ Kurang komunikasi | 85% | Niculae et al. (2015) |
+| 🧠 Narcissism & Dark Triad | 85% | Buss et al. (1997) |
+| 🔗 Insecure attachment | 65% | Hazan & Shaver (1987) |
 
-### Perbedaan Gender
+### ⚖️ Perbedaan Gender
 
-- **Pria**: Cenderung selingkuh karena faktor seksual (75%)
-- **Wanita**: Cenderung selingkuh karena faktor emosional (80%)
-- Wanita melaporkan dampak psikologis yang lebih berat
+- 👨 **Pria**: Cenderung selingkuh karena faktor seksual (75%)
+- 👩 **Wanita**: Cenderung selingkuh karena faktor emosional (80%)
+- 💔 Wanita melaporkan dampak psikologis yang lebih berat
 
-### Dampak Psikologis
+### 🧠 Dampak Psikologis
 
 | Pihak | Dampak Utama | Skor |
 |-------|-------------|------|
-| Korban | Depresi, anxiety, PTSD, kesulitan percaya | 90% |
-| Pelaku | Rasa bersalah, malu, penyesalan | 70% |
-| Hubungan | Kehilangan kepercayaan | 95% |
+| 😔 Korban | Depresi, anxiety, PTSD, kesulitan percaya | 90% |
+| 😞 Pelaku | Rasa bersalah, malu, penyesalan | 70% |
+| 💔 Hubungan | Kehilangan kepercayaan | 95% |
 
 ---
 
-## Model Machine Learning
+## 🤖 Model Machine Learning
 
-### Perbandingan Model
+### 📊 Perbandingan Model
 
 | Model | CV Accuracy | Test Accuracy |
 |-------|------------|---------------|
-| Logistic Regression | 0.8234 | 0.8312 |
-| Linear SVC | 0.8198 | 0.8276 |
-| Random Forest | 0.7845 | 0.7923 |
-| Gradient Boosting | 0.8067 | 0.8134 |
-| **Ensemble (Voting)** | **0.8412** | **0.8489** |
+| 📈 Logistic Regression | 0.8234 | 0.8312 |
+| 📊 Linear SVC | 0.8198 | 0.8276 |
+| 🌲 Random Forest | 0.7845 | 0.7923 |
+| 🚀 Gradient Boosting | 0.8067 | 0.8134 |
+| 🏆 **Ensemble (Voting)** | **0.8412** | **0.8489** |
 
-### Prediktor Terkuat
+### 🎯 Prediktor Terkuat
 
 Model ensemble menunjukkan bahwa fitur-fitur berikut memiliki kontribusi tertinggi terhadap prediksi sentimen negatif:
-- Kata kunci terkait kekecewaan dan pengkhianatan
-- Pola bahasa ekspresif emosi negatif
-- Konteks hubungan dan kepercayaan
+- 🔤 Kata kunci terkait kekecewaan dan pengkhianatan
+- 💬 Pola bahasa ekspresif emosi negatif
+- 💔 Konteks hubungan dan kepercayaan
 
 ---
 
@@ -158,8 +190,8 @@ Model ensemble menunjukkan bahwa fitur-fitur berikut memiliki kontribusi terting
 
 ```bash
 # Clone repository
-git clone https://github.com/Alif1232-Al/Analisis-Sentimen-Perselingkuhan-EDA.git
-cd Analisis-Sentimen-Perselingkuhan-EDA
+git clone https://github.com/Alif1232-Al/Analisis-Sentimen-Perselingkuhan-Exploratory-Data-Analysis-EDA-Preprocessing.git
+cd Analisis-Sentimen-Perselingkuhan-Exploratory-Data-Analysis-EDA-Preprocessing
 
 # Buat virtual environment
 python -m venv venv
